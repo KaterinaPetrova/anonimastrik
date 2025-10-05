@@ -1,0 +1,81 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# --- Packaging / distribution ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual environments ---
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+.conda/
+
+# Pip wheel metadata
+pip-wheel-metadata/
+
+# --- Unit test / coverage ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# --- Type checkers / linters ---
+.mypy_cache/
+.pyre/
+.pytype/
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.iml
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Environment variables files ---
+.env
+.env.*
+*.env
+
+# --- Logs and runtime ---
+logs/
+*.log
+
+# --- Project local data (do not commit runtime targets) ---
+data/config.json
+
+# --- Misc ---
+.python-version
